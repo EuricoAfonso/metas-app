@@ -1,6 +1,6 @@
 {
- "versao": 24,
- "ficheiro": "metas-24.apk",
- "sha256": "097e43a05ff406e9c6d339ffed0bbb88bcd5ffc0f0c678d9c7b251af0ea9d1eb",
- "notas": "• Metas: o campo Diário só aparece se tiveres mais do que um diário\n• Apagar um diário já não apaga as metas"
+ "versao": 26,
+ "ficheiro": "metas-26.apk",
+ "sha256": "e9c294c159a4d239f9d845ea1f03b78c6d3f8c832d7991302b5ec905ad0706e3",
+ "notas": "• Paleta de cores nova, com a app a mudar enquanto escolhes\n• Cada pessoa da casa tem a sua cor. Muda-se em Definições › Casa"
 }
