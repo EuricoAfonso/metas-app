@@ -1,6 +1,6 @@
 {
- "versao": 23,
- "ficheiro": "metas-23.apk",
- "sha256": "4f9c0e19201f8f943e3c5a8c8efdaf48748d7ea817f1cb7c2d7794ce925e59a0",
- "notas": "• Botão Resumo nos Afazeres: o que ficou por fazer na semana e no mês, com o motivo\n• Definições em abas"
+ "versao": 24,
+ "ficheiro": "metas-24.apk",
+ "sha256": "097e43a05ff406e9c6d339ffed0bbb88bcd5ffc0f0c678d9c7b251af0ea9d1eb",
+ "notas": "• Metas: o campo Diário só aparece se tiveres mais do que um diário\n• Apagar um diário já não apaga as metas"
 }
