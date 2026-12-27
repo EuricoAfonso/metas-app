@@ -1,6 +1,6 @@
 {
- "versao": 28,
- "ficheiro": "metas-28.apk",
- "sha256": "228d8a4360580e2ebaa5c630758fbe2ee109e8e8621f4e4c3cfc1b23040b35a8",
- "notas": "• Fecho do dia às 22:00: só o motivo que falta e as 3 prioridades de amanhã\n• Juntar afazeres por voz: toca no 🎤 nos Afazeres"
+ "versao": 29,
+ "ficheiro": "metas-29.apk",
+ "sha256": "5caa2ab0a17ca48fe5390d07121e9d46659bf39daa5f461210a14d54b3f49736",
+ "notas": "• Dia por horas: toca em 🕐 Horas nos Afazeres\n• Aviso quando dois afazeres chocam\n• Fecho do dia às 22:00 e afazeres por voz 🎤"
 }
