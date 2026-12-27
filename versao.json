@@ -1,6 +1,6 @@
 {
- "versao": 17,
- "ficheiro": "metas-17.apk",
- "sha256": "0d93e8af26dd6d4bb3e9573be6060480adfa48c37a582b8f050341535e5dfcd5",
- "notas": "• NIF da família: vê os números em «Que NIF?». Passam para os telemóveis da casa"
+ "versao": 21,
+ "ficheiro": "metas-21.apk",
+ "sha256": "44ce7b8d7c1f08942e6b8ebbe5a67f2684ccd8c2f89099a84820f2b3f2e1f40a",
+ "notas": "• Resumo: o que ficou por fazer na semana e no mês, dia a dia, com o motivo\n• Definições em abas: Aspeto, Avisos, Casa e Sistema\n• Todas as cores em «Pintar a app»"
 }

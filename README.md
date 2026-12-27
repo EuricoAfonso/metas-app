@@ -2,6 +2,6 @@
 
 Instalador da app METAS para Android.
 
-**[Descarregar a versão 17](https://raw.githubusercontent.com/EuricoAfonso/metas-app/main/metas-17.apk)**
+**[Descarregar a versão 21](https://raw.githubusercontent.com/EuricoAfonso/metas-app/main/metas-21.apk)**
 
 Se já tens o METAS, instala por cima. Não apagues a app, senão perdes os dados.
