@@ -1,6 +1,6 @@
 {
- "versao": 14,
- "ficheiro": "metas-14.apk",
- "sha256": "520cd980ec6a27977436ee3370fa2157a33e257d7216ddc70b61876fb7fa19d2",
- "notas": "• Escolher a hora e o toque dos avisos"
+ "versao": 16,
+ "ficheiro": "metas-16.apk",
+ "sha256": "67ed48e396a9cd77ef42358620e7a2f7d3022537f26250a0a174cf3cf016c39a",
+ "notas": "• Ligar os dois telemóveis em casa\n• A app avisa quando há uma versão nova e instala-a"
 }
