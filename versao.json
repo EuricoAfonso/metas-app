@@ -1,6 +1,6 @@
 {
- "versao": 32,
- "ficheiro": "metas-32.apk",
- "sha256": "6af7f31d5d30926b63fbf1d8cfc3ef63c944b3f56ba3cabe44a49cbbfcf70c30",
- "notas": "• A autorização de ecrã completo mantém-se quando atualizas\n• Pop-up quando há uma versão nova\n• Lê faturas por fotografia, com a tua chave da API"
+ "versao": 33,
+ "ficheiro": "metas-33.apk",
+ "sha256": "2e3813eb60b53d968f087009b209311f5705eb7992ec591e9cff287540643a80",
+ "notas": "• Saldo estimado da API junto às faturas\n• Aviso quando chega ao mínimo que escolheres"
 }
