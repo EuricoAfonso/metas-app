@@ -1,6 +1,6 @@
 {
- "versao": 29,
- "ficheiro": "metas-29.apk",
- "sha256": "5caa2ab0a17ca48fe5390d07121e9d46659bf39daa5f461210a14d54b3f49736",
- "notas": "• Dia por horas: toca em 🕐 Horas nos Afazeres\n• Aviso quando dois afazeres chocam\n• Fecho do dia às 22:00 e afazeres por voz 🎤"
+ "versao": 32,
+ "ficheiro": "metas-32.apk",
+ "sha256": "6af7f31d5d30926b63fbf1d8cfc3ef63c944b3f56ba3cabe44a49cbbfcf70c30",
+ "notas": "• A autorização de ecrã completo mantém-se quando atualizas\n• Pop-up quando há uma versão nova\n• Lê faturas por fotografia, com a tua chave da API"
 }
