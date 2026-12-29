@@ -1,6 +1,6 @@
 {
- "versao": 34,
- "ficheiro": "metas-34.apk",
- "sha256": "cb5f74bb202a58e7caad77fae510e6007d31beeac022c1142bb04bb9f337bfd8",
- "notas": "• Widget para o ecrã principal (Definições › Aspeto)\n• Fecho do dia: o que faço diferente amanhã\n• Voz: percebe vários afazeres numa frase\n• Deixa de insistir no «Autorizar» do ecrã completo"
+ "versao": 35,
+ "ficheiro": "metas-35.apk",
+ "sha256": "7e5c42602e93f7c7dccf50778d1d5d37933a582f430f25f00cddcf8823ac9623",
+ "notas": "• Página inicial nova, com o foco de hoje\n• Cores novas: azul-marinho e terracota\n• Ícones no menu de baixo\n• Widget e Despesas com o mesmo estilo"
 }
