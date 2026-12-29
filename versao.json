@@ -1,6 +1,6 @@
 {
- "versao": 38,
- "ficheiro": "metas-38.apk",
- "sha256": "982ee272660eab46ed03523293dd1ce1da1734065842e84fc683ef6004a621b1",
- "notas": "• Os afazeres de trabalho param no lanche, no almoço e à saída, e continuam sozinhos\n• Intervalo do lanche no horário de trabalho\n• Cada meta grande pode contar no trabalho ou ficar de fora"
+ "versao": 41,
+ "ficheiro": "metas-41.apk",
+ "sha256": "797aef9301fba9fd5d41f22176246953e825a374b856db8c01a42b846358cc55",
+ "notas": "• Imprevisto: em Novo afazer (+), começa já a contar, no fim diz-se o que foi, e as tarefas de trabalho seguintes avançam\n• O que fiz: o dia por horas, com afazeres e imprevistos\n• 🎤 pergunta em voz alta o dia, a hora e a duração que faltarem, e guarda com um «sim»\n• 📌 Hora fixa: um imprevisto não a muda"
 }
