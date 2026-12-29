@@ -1,6 +1,6 @@
 {
- "versao": 45,
- "ficheiro": "metas-45.apk",
- "sha256": "3d8232e7cf76c751eb833d085a474278aafbdd77e4714434604c2d3e1d4a7ab2",
- "notas": "• Parar uma tarefa por um imprevisto e voltar logo a ela\n• Acabaste mais cedo? A app pergunta se queres antecipar as tarefas de trabalho seguintes\n• Uma tarefa que ficou a meio continua no dia de trabalho seguinte e as outras avançam\n• IRS: cada despesa conta para o ano da sua data, e as contas foram corrigidas"
+ "versao": 47,
+ "ficheiro": "metas-47.apk",
+ "sha256": "0c2e3690790cf20e1748ccd3d3e231a83b11c7a445d7f16a709acac4ddf91025",
+ "notas": "• O que fiz: mostra as horas a que começaste e acabaste, por ordem, mesmo sem hora marcada\n• O que marcas como feito sem carregar em Começar mostra a hora a que acabou\n• Cópia de segurança: um botão guarda no telemóvel e outro envia para outro sítio"
 }
