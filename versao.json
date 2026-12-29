@@ -1,6 +1,6 @@
 {
- "versao": 36,
- "ficheiro": "metas-36.apk",
- "sha256": "facd68189c212edf84cae77a74b358c82ab226b4eae8cf02a0949c1244116fd8",
- "notas": "• Finalizar um afazer para logo o tempo e cancela o aviso\n• Botão Finalizar no afazer e no aviso do fim do tempo"
+ "versao": 37,
+ "ficheiro": "metas-37.apk",
+ "sha256": "e9acbd0ca3b8feb883363f8ad9ddad67ae7335a942572dfa444b5b7508da4221",
+ "notas": "• Gastos: escolhe Preciso, Quero, Cultura ou Imprevisto, e a app lembra-se\n• Onde foi: para onde vai o dinheiro e o fecho do mês\n• Afazeres: Ficou a meio, com o que começaste e não acabaste\n• Avisos e alarmes com as cores novas"
 }
