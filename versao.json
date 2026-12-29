@@ -1,6 +1,6 @@
 {
- "versao": 37,
- "ficheiro": "metas-37.apk",
- "sha256": "e9acbd0ca3b8feb883363f8ad9ddad67ae7335a942572dfa444b5b7508da4221",
- "notas": "• Gastos: escolhe Preciso, Quero, Cultura ou Imprevisto, e a app lembra-se\n• Onde foi: para onde vai o dinheiro e o fecho do mês\n• Afazeres: Ficou a meio, com o que começaste e não acabaste\n• Avisos e alarmes com as cores novas"
+ "versao": 38,
+ "ficheiro": "metas-38.apk",
+ "sha256": "982ee272660eab46ed03523293dd1ce1da1734065842e84fc683ef6004a621b1",
+ "notas": "• Os afazeres de trabalho param no lanche, no almoço e à saída, e continuam sozinhos\n• Intervalo do lanche no horário de trabalho\n• Cada meta grande pode contar no trabalho ou ficar de fora"
 }
