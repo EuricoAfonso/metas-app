@@ -1,6 +1,6 @@
 {
- "versao": 35,
- "ficheiro": "metas-35.apk",
- "sha256": "7e5c42602e93f7c7dccf50778d1d5d37933a582f430f25f00cddcf8823ac9623",
- "notas": "• Página inicial nova, com o foco de hoje\n• Cores novas: azul-marinho e terracota\n• Ícones no menu de baixo\n• Widget e Despesas com o mesmo estilo"
+ "versao": 36,
+ "ficheiro": "metas-36.apk",
+ "sha256": "facd68189c212edf84cae77a74b358c82ab226b4eae8cf02a0949c1244116fd8",
+ "notas": "• Finalizar um afazer para logo o tempo e cancela o aviso\n• Botão Finalizar no afazer e no aviso do fim do tempo"
 }
