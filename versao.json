@@ -1,6 +1,6 @@
 {
- "versao": 47,
- "ficheiro": "metas-47.apk",
- "sha256": "0c2e3690790cf20e1748ccd3d3e231a83b11c7a445d7f16a709acac4ddf91025",
- "notas": "• O que fiz: mostra as horas a que começaste e acabaste, por ordem, mesmo sem hora marcada\n• O que marcas como feito sem carregar em Começar mostra a hora a que acabou\n• Cópia de segurança: um botão guarda no telemóvel e outro envia para outro sítio"
+ "versao": 50,
+ "ficheiro": "metas-50.apk",
+ "sha256": "b3d74308a29e7444c88172eb18999470756f884031e32999e0e8999f671d6f9b",
+ "notas": "• Voz também nas metas, submetas, gastos, lista de compras e campos de texto\n• Copiar etapas de um modelo para outros, ou de outra coleção\n• Saldo da API: quanto custou cada serviço"
 }
