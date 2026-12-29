@@ -1,6 +1,6 @@
 {
- "versao": 42,
- "ficheiro": "metas-42.apk",
- "sha256": "4a7e06b5aa0b2f67f0cf2f019d802b548d2cc44e054f7c065497b012b1e6d932",
- "notas": "• Voltar fecha a janela aberta e, nos ecrãs principais, vai logo para o Início\n• O botão de voltar do telemóvel faz o mesmo\n• Antes de sair de um afazer ou meta por guardar, a app avisa"
+ "versao": 45,
+ "ficheiro": "metas-45.apk",
+ "sha256": "3d8232e7cf76c751eb833d085a474278aafbdd77e4714434604c2d3e1d4a7ab2",
+ "notas": "• Parar uma tarefa por um imprevisto e voltar logo a ela\n• Acabaste mais cedo? A app pergunta se queres antecipar as tarefas de trabalho seguintes\n• Uma tarefa que ficou a meio continua no dia de trabalho seguinte e as outras avançam\n• IRS: cada despesa conta para o ano da sua data, e as contas foram corrigidas"
 }
