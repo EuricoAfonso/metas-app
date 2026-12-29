@@ -1,6 +1,6 @@
 {
- "versao": 41,
- "ficheiro": "metas-41.apk",
- "sha256": "797aef9301fba9fd5d41f22176246953e825a374b856db8c01a42b846358cc55",
- "notas": "• Imprevisto: em Novo afazer (+), começa já a contar, no fim diz-se o que foi, e as tarefas de trabalho seguintes avançam\n• O que fiz: o dia por horas, com afazeres e imprevistos\n• 🎤 pergunta em voz alta o dia, a hora e a duração que faltarem, e guarda com um «sim»\n• 📌 Hora fixa: um imprevisto não a muda"
+ "versao": 42,
+ "ficheiro": "metas-42.apk",
+ "sha256": "4a7e06b5aa0b2f67f0cf2f019d802b548d2cc44e054f7c065497b012b1e6d932",
+ "notas": "• Voltar fecha a janela aberta e, nos ecrãs principais, vai logo para o Início\n• O botão de voltar do telemóvel faz o mesmo\n• Antes de sair de um afazer ou meta por guardar, a app avisa"
 }
