@@ -1,6 +1,6 @@
 {
- "versao": 55,
- "ficheiro": "metas-55.apk",
- "sha256": "4e38e6f8de21fcc2446e7851bfa431b55d05d60d9c894c686c389e8f45ae8c04",
- "notas": "• Tarefas de hoje sempre todas à vista, cada uma no seu lugar\n• Terminadas em baixo, riscadas\n• Próximos dias fechados numa linha"
+ "versao": 56,
+ "ficheiro": "metas-56.apk",
+ "sha256": "0cb6f1b735c6f933fe8c33e6f7b089ee1a3b51af12a9cac9a9f779c95b4e2a08",
+ "notas": "• Próximas tarefas: só as que não se repetem\n• Calendário: as que se repetem já não marcam bolinhas"
 }
