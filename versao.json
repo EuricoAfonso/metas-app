@@ -1,6 +1,6 @@
 {
- "versao": 53,
- "ficheiro": "metas-53.apk",
- "sha256": "d0113a021f33a699e87d2106a5d054a77dfd9872969c0b0bba4263e3df5f1a4a",
- "notas": "• O aviso de minutos livres desaparece quando tens uma tarefa a contar"
+ "versao": 54,
+ "ficheiro": "metas-54.apk",
+ "sha256": "093eae88855457c96cc84c63d36e7d246678ef38ca48c4c35baa4db42ef25fce",
+ "notas": "• Lista de compras: cada artigo tem lugar para a quantidade\n• Por voz: diz vários artigos seguidos, com as quantidades. A app pergunta as que faltarem"
 }
