@@ -1,6 +1,6 @@
 {
- "versao": 58,
- "ficheiro": "metas-58.apk",
- "sha256": "f0d961e92915f603c8b9b0ab5269c1e14c00ee27532421259d77d7deadaefae2",
- "notas": "• Início: carrinho que abre logo a lista de compras\n• Início: moedas que abrem logo um novo gasto"
+ "versao": 59,
+ "ficheiro": "metas-59.apk",
+ "sha256": "d70e59452ce634a72e95b3a2da875585d4d58bbcdd98eaf4512c977b5787f75b",
+ "notas": "• Lista de compras: toca no lápis para mudar o nome de um artigo ou tirá-lo da lista"
 }
