@@ -1,6 +1,6 @@
 {
- "versao": 59,
- "ficheiro": "metas-59.apk",
- "sha256": "d70e59452ce634a72e95b3a2da875585d4d58bbcdd98eaf4512c977b5787f75b",
- "notas": "• Lista de compras: toca no lápis para mudar o nome de um artigo ou tirá-lo da lista"
+ "versao": 60,
+ "ficheiro": "metas-60.apk",
+ "sha256": "251354dd062358d10966a9b7e391c276f9f9bfaee734b7b3098f61ad36ec2275",
+ "notas": "• Compras por voz: se perceber mal, diz «está errado» ou «não, é…» e repete o artigo\n• Ao abrir a lista de compras, pergunta se queres o ecrã sempre ligado"
 }
