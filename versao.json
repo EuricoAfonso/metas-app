@@ -1,6 +1,6 @@
 {
- "versao": 57,
- "ficheiro": "metas-57.apk",
- "sha256": "c229c3df83f7ac5924ce3ef7f50217d80d497b6400eeb3145122ff20f26c8465",
- "notas": "• Lista de compras: lê a fatura com a câmara e põe os preços nos artigos\n• Mostra à parte o que compraste fora da lista"
+ "versao": 58,
+ "ficheiro": "metas-58.apk",
+ "sha256": "f0d961e92915f603c8b9b0ab5269c1e14c00ee27532421259d77d7deadaefae2",
+ "notas": "• Início: carrinho que abre logo a lista de compras\n• Início: moedas que abrem logo um novo gasto"
 }
