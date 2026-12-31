@@ -1,6 +1,6 @@
 {
- "versao": 60,
- "ficheiro": "metas-60.apk",
- "sha256": "251354dd062358d10966a9b7e391c276f9f9bfaee734b7b3098f61ad36ec2275",
- "notas": "• Compras por voz: se perceber mal, diz «está errado» ou «não, é…» e repete o artigo\n• Ao abrir a lista de compras, pergunta se queres o ecrã sempre ligado"
+ "versao": 61,
+ "ficheiro": "metas-61.apk",
+ "sha256": "53ee7dedcd24dcbb76ac0a7b5b3fadc3ab3cd8878605a048c50804f7aabb4705",
+ "notas": "• A app separa sozinha a lista de compras, os gastos e as faturas em Preciso e Quero\n• Onde foi: as pequenas compras que somam e o que mais pesou em Quero"
 }
