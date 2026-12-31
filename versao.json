@@ -1,6 +1,6 @@
 {
- "versao": 61,
- "ficheiro": "metas-61.apk",
- "sha256": "53ee7dedcd24dcbb76ac0a7b5b3fadc3ab3cd8878605a048c50804f7aabb4705",
- "notas": "• A app separa sozinha a lista de compras, os gastos e as faturas em Preciso e Quero\n• Onde foi: as pequenas compras que somam e o que mais pesou em Quero"
+ "versao": 62,
+ "ficheiro": "metas-62.apk",
+ "sha256": "1d194c6ebfadb9fbe5e0728e78c03cbf339b5a858ef4d1dbe12652fe2c80a9f0",
+ "notas": "• Fatura: podes corrigir à mão os preços, os descontos e o total, e juntar um artigo que falte\n• Se a soma não bater certo com a fatura, a app mostra a diferença e só aceita se confirmares\n• Os artigos a que falta o preço ou a quantidade ficam a vermelho na lista"
 }
