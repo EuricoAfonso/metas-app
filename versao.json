@@ -1,6 +1,6 @@
 {
- "versao": 56,
- "ficheiro": "metas-56.apk",
- "sha256": "0cb6f1b735c6f933fe8c33e6f7b089ee1a3b51af12a9cac9a9f779c95b4e2a08",
- "notas": "• Próximas tarefas: só as que não se repetem\n• Calendário: as que se repetem já não marcam bolinhas"
+ "versao": 57,
+ "ficheiro": "metas-57.apk",
+ "sha256": "c229c3df83f7ac5924ce3ef7f50217d80d497b6400eeb3145122ff20f26c8465",
+ "notas": "• Lista de compras: lê a fatura com a câmara e põe os preços nos artigos\n• Mostra à parte o que compraste fora da lista"
 }
