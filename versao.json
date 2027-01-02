@@ -1,6 +1,6 @@
 {
- "versao": 62,
- "ficheiro": "metas-62.apk",
- "sha256": "1d194c6ebfadb9fbe5e0728e78c03cbf339b5a858ef4d1dbe12652fe2c80a9f0",
- "notas": "• Fatura: podes corrigir à mão os preços, os descontos e o total, e juntar um artigo que falte\n• Se a soma não bater certo com a fatura, a app mostra a diferença e só aceita se confirmares\n• Os artigos a que falta o preço ou a quantidade ficam a vermelho na lista"
+ "versao": 63,
+ "ficheiro": "metas-63.apk",
+ "sha256": "3875564cab772e6a2dd53afbc951475152c6ecdeeb9c10f6d2ceff1c557c20d5",
+ "notas": "• Imprimir \"O que fiz\": escolhes as datas e sai em A4, com 5 dias por folha\n• Os começos atrasados aparecem a vermelho também no papel\n• O widget passa a dizer \"tarefa\""
 }
